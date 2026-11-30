@@ -1,0 +1,8 @@
+{
+  "name": "AKW Computers",
+  "description": "End-to-end enterprise IT infrastructure, hardware supply, networking, cloud, cybersecurity, and managed IT services by AKW Computers Private Limited, Nehru Place, New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
